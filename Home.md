@@ -2,6 +2,8 @@ Welcome to the Ethereum-Options-Marketplace wiki!
 
 Useful resources
 
+https://solidity.readthedocs.io/en/develop/introduction-to-smart-contracts.html
+
 http://optioncreator.com/options-calculator
 
 https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model#Black.E2.80.93Scholes_in_practice
